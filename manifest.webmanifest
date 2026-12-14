@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "World Dungeon: Season Zero",
-  "short_name": "World Dungeon",
+  "name": "Everdescent: The Lantern Accord",
+  "short_name": "Everdescent",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -20,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "A turn-based survival expedition across fractured realms."
 }

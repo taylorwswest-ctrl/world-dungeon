@@ -1,6 +1,6 @@
-// World Dungeon offline shell. Increment version on each release.
+// Everdescent offline shell. Increment version on each release.
 const PREFIX='world-dungeon-pwa-';
-const CACHE=PREFIX+'1.2.2-685098122fd1';
+const CACHE=PREFIX+'1.2.3-d7234c561708';
 const ROOT=self.registration.scope;
 const ASSETS=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));})());});
