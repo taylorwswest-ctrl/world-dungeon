@@ -10,3 +10,6 @@ This project uses AI-assisted code, writing and original procedural artwork and 
 
 ## Update compatibility
 The legacy save format, local storage keys, service worker scope and application manifest ID are intentionally unchanged.
+
+## v1.2.4: The Worth of Wonder
+High-rarity equipment has scaled base damage/armor/capacity, stronger affixes, slot-specific resonance, nine Celestial relics, two equipment sets and workshop reforging. Existing save IDs, affix names, condition, enchantments, and ownership are unchanged. Power estimate is a heuristic, not a universal best-in-slot ranking.
